@@ -1,0 +1,18 @@
+body{
+    background:#f8f9fa;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.card{
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.rounded-circle{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+}
